@@ -10,6 +10,6 @@
   "devDependencies": {
     "@aeria-ui/i18n": "^0.0.19",
     "@changesets/cli": "^3.2.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
